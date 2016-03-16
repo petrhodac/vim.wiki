@@ -1,0 +1,4 @@
+# Kurz VIMu
+
+## Ukoly:
+
