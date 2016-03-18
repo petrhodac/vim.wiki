@@ -2,6 +2,8 @@
 
 ## Ukoly:
 
+
+### nrpe.cfg
 1. Radky 1-9 smazat + editace by email a datum(date)
 2. server_port=5666 -> 6666
 3. nrpe_user=nagios a nrpe_group=nagios -> s/nagios/nrpe 
